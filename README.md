@@ -1,12 +1,11 @@
-<h1 align="center">Hi, I'm Yuniz 👋</h1>
+<h1 align="center">Hi, I'm Yun Iz 👋</h1>
 
 <p align="center">
-  <em>Freelance Developer · AI & Data Enthusiast · Building things that matter with Malaysian open data</em>
+  <em>Freelance Developer · JS Games · Building Malaysian Things</em>
 </p>
 
 <p align="center">
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:yun.izzulkarnain@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=yunizzulkarnain&style=flat&color=blue" alt="profile views"/>
 </p>
 
@@ -16,9 +15,9 @@
 
 I'm a freelance developer from Malaysia who builds across the full stack — from AI-powered data tools to browser games to VS Code extensions. I love working with real-world open data (especially [OpenDOSM](https://open.dosm.gov.my)) to build things that are actually useful for Malaysians.
 
-- 🔭 Currently building: AI chatbots, analytics dashboards & JS games
-- 🌱 Exploring: LLMs, Python ML pipelines, React Native
-- 🇲🇾 Passionate about: Malaysian open data & local tech solutions
+- 🔭 Currently building: AI-enhanced JS games, analytics dashboards
+- 🌱 Exploring: LLMs, Python ML pipelines
+- 🇲🇾 Passionate about: Malaysian open data & local games tech solutions
 - 💬 Ask me about: Laravel, Python, JavaScript, or anything open data
 
 ---
@@ -34,22 +33,11 @@ I'm a freelance developer from Malaysia who builds across the full stack — fro
 **Frameworks & Tools**
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![VS Code](https://img.shields.io/badge/VS_Code_Extension-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white)
 ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3dotjs&logoColor=white)
 
-**AI & Data**
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-**Infrastructure**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 ---
 
@@ -89,10 +77,4 @@ I'm a freelance developer from Malaysia who builds across the full stack — fro
 - 🤝 Open source collaborations
 - 💡 Ideas involving Malaysian open data
 
-> *"Build things that are useful, not just impressive."*
-
----
-
-<p align="center">
-  <em>Data sourced from <a href="https://open.dosm.gov.my">OpenDOSM</a> — Malaysia's official open data portal</em>
-</p>
+> *"Business is giving good advice."*
